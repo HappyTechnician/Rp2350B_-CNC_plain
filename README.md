@@ -11,3 +11,6 @@ The default build environment is Visual Studio Code, it is surprisingly easy to 
 
 ---
 2025-03-06
+***************  2025-12-21 *********
+
+This Repo is a Docker build directive for my generic RP2350B board..
